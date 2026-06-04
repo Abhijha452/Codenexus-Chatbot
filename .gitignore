@@ -1,0 +1,13 @@
+target/
+*.class
+*.jar
+*.war
+.env
+.env.local
+application-prod.yml
+application-local.yml
+*.iml
+.idea/
+.vscode/
+.DS_Store
+*.log
